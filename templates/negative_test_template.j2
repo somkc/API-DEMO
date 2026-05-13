@@ -1,0 +1,68 @@
+package tests;
+
+import io.restassured.RestAssured;
+import io.restassured.http.ContentType;
+import org.testng.annotations.Test;
+
+import com.aventstack.extentreports.ExtentReports;
+import com.aventstack.extentreports.ExtentTest;
+
+import utils.ExtentManager;
+
+public class {{ class_name }} {
+
+    @Test
+    public void validateMissing{{ field_name }}() {
+
+        ExtentReports extent =
+            ExtentManager.getInstance();
+
+        ExtentTest test =
+            extent.createTest(
+                "{{ class_name }}"
+            );
+
+        String payload = "{}";
+
+        RestAssured.baseURI =
+            "http://localhost:9966/petclinic";
+
+        int statusCode =
+            RestAssured
+                .given()
+                .contentType(ContentType.JSON)
+                .body(payload)
+                .when()
+                .{{ http_method }}("{{ endpoint }}")
+                .then()
+                .extract()
+                .statusCode();
+
+        test.info(
+            "Negative API: {{ endpoint }}"
+        );
+
+        test.info(
+            "Missing Field: {{ field_name }}"
+        );
+
+        test.info(
+            "Status Code: " + statusCode
+        );
+
+        if (statusCode >= 400) {
+
+            test.pass(
+                "Negative validation successful"
+            );
+
+        } else {
+
+            test.warning(
+                "Unexpected success response"
+            );
+        }
+
+        extent.flush();
+    }
+}

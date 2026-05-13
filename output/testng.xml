@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="GeneratedSuite">
+
+    <test name="GeneratedTests">
+
+        <packages>
+            <package name="tests"/>
+        </packages>
+
+    </test>
+
+</suite>

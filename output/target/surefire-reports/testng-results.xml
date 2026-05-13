@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="34" passed="34" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-13T09:51:41 IST" name="Surefire suite" finished-at="2026-05-13T09:51:43 IST" duration-ms="1828">
+    <groups>
+    </groups>
+    <test started-at="2026-05-13T09:51:41 IST" name="Surefire test" finished-at="2026-05-13T09:51:43 IST" duration-ms="1828">
+      <class name="tests.UpdateapetsdetailsTest">
+        <test-method signature="test_put()[pri:0, instance:tests.UpdateapetsdetailsTest@7ff2a664]" started-at="2026-05-13T09:51:43 IST" name="test_put" finished-at="2026-05-13T09:51:43 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_put -->
+      </class> <!-- tests.UpdateapetsdetailsTest -->
+      <class name="tests.CreateavisitTest">
+        <test-method signature="test_post()[pri:0, instance:tests.CreateavisitTest@516be40f]" started-at="2026-05-13T09:51:42 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.CreateavisitTest -->
+      <class name="tests.UpdateavetbyidTest">
+        <test-method signature="test_put()[pri:0, instance:tests.UpdateavetbyidTest@b7f23d9]" started-at="2026-05-13T09:51:43 IST" name="test_put" finished-at="2026-05-13T09:51:43 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_put -->
+      </class> <!-- tests.UpdateavetbyidTest -->
+      <class name="tests.DeleteapetbyidTest">
+        <test-method signature="test_delete()[pri:0, instance:tests.DeleteapetbyidTest@646be2c3]" started-at="2026-05-13T09:51:42 IST" name="test_delete" finished-at="2026-05-13T09:51:42 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_delete -->
+      </class> <!-- tests.DeleteapetbyidTest -->
+      <class name="tests.GetapettypebyidTest">
+        <test-method signature="test_get()[pri:0, instance:tests.GetapettypebyidTest@dd3b207]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:42 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.GetapettypebyidTest -->
+      <class name="tests.AddsapetownerTest">
+        <test-method signature="test_post()[pri:0, instance:tests.AddsapetownerTest@1c72da34]" started-at="2026-05-13T09:51:41 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="1108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.AddsapetownerTest -->
+      <class name="tests.DeleteavisitbyidTest">
+        <test-method signature="test_delete()[pri:0, instance:tests.DeleteavisitbyidTest@221af3c0]" started-at="2026-05-13T09:51:42 IST" name="test_delete" finished-at="2026-05-13T09:51:42 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_delete -->
+      </class> <!-- tests.DeleteavisitbyidTest -->
+      <class name="tests.ListsvisitsTest">
+        <test-method signature="test_get()[pri:0, instance:tests.ListsvisitsTest@709ba3fb]" started-at="2026-05-13T09:51:43 IST" name="test_get" finished-at="2026-05-13T09:51:43 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.ListsvisitsTest -->
+      <class name="tests.UpdateapettypebyidTest">
+        <test-method signature="test_put()[pri:0, instance:tests.UpdateapettypebyidTest@525b461a]" started-at="2026-05-13T09:51:43 IST" name="test_put" finished-at="2026-05-13T09:51:43 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_put -->
+      </class> <!-- tests.UpdateapettypebyidTest -->
+      <class name="tests.UpdateavisitbyidTest">
+        <test-method signature="test_put()[pri:0, instance:tests.UpdateavisitbyidTest@61d47554]" started-at="2026-05-13T09:51:43 IST" name="test_put" finished-at="2026-05-13T09:51:43 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_put -->
+      </class> <!-- tests.UpdateavisitbyidTest -->
+      <class name="tests.DeleteanownerbyidTest">
+        <test-method signature="test_delete()[pri:0, instance:tests.DeleteanownerbyidTest@3c0a50da]" started-at="2026-05-13T09:51:42 IST" name="test_delete" finished-at="2026-05-13T09:51:42 IST" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_delete -->
+      </class> <!-- tests.DeleteanownerbyidTest -->
+      <class name="tests.DeleteavetbyidTest">
+        <test-method signature="test_delete()[pri:0, instance:tests.DeleteavetbyidTest@19dc67c2]" started-at="2026-05-13T09:51:42 IST" name="test_delete" finished-at="2026-05-13T09:51:42 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_delete -->
+      </class> <!-- tests.DeleteavetbyidTest -->
+      <class name="tests.ListspetownersTest">
+        <test-method signature="test_get()[pri:0, instance:tests.ListspetownersTest@7bc1a03d]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:42 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.ListspetownersTest -->
+      <class name="tests.UpdateaspecialtybyidTest">
+        <test-method signature="test_put()[pri:0, instance:tests.UpdateaspecialtybyidTest@58c1c010]" started-at="2026-05-13T09:51:43 IST" name="test_put" finished-at="2026-05-13T09:51:43 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_put -->
+      </class> <!-- tests.UpdateaspecialtybyidTest -->
+      <class name="tests.GetapetownerbyidTest">
+        <test-method signature="test_get()[pri:0, instance:tests.GetapetownerbyidTest@78a2da20]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:42 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.GetapetownerbyidTest -->
+      <class name="tests.CreateavetTest">
+        <test-method signature="test_post()[pri:0, instance:tests.CreateavetTest@473b46c3]" started-at="2026-05-13T09:51:42 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.CreateavetTest -->
+      <class name="tests.CreateauserTest">
+        <test-method signature="test_post()[pri:0, instance:tests.CreateauserTest@15d9bc04]" started-at="2026-05-13T09:51:42 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.CreateauserTest -->
+      <class name="tests.CreateaspecialtyTest">
+        <test-method signature="test_post()[pri:0, instance:tests.CreateaspecialtyTest@1e9e725a]" started-at="2026-05-13T09:51:42 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.CreateaspecialtyTest -->
+      <class name="tests.GetaspecialtybyidTest">
+        <test-method signature="test_get()[pri:0, instance:tests.GetaspecialtybyidTest@551bdc27]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:42 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.GetaspecialtybyidTest -->
+      <class name="tests.ListspettypesTest">
+        <test-method signature="test_get()[pri:0, instance:tests.ListspettypesTest@ba8d91c]" started-at="2026-05-13T09:51:43 IST" name="test_get" finished-at="2026-05-13T09:51:43 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.ListspettypesTest -->
+      <class name="tests.UpdateapetbyidTest">
+        <test-method signature="test_put()[pri:0, instance:tests.UpdateapetbyidTest@3d36e4cd]" started-at="2026-05-13T09:51:43 IST" name="test_put" finished-at="2026-05-13T09:51:43 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_put -->
+      </class> <!-- tests.UpdateapetbyidTest -->
+      <class name="tests.ListsspecialtiesTest">
+        <test-method signature="test_get()[pri:0, instance:tests.ListsspecialtiesTest@7364985f]" started-at="2026-05-13T09:51:43 IST" name="test_get" finished-at="2026-05-13T09:51:43 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.ListsspecialtiesTest -->
+      <class name="tests.CreateapettypeTest">
+        <test-method signature="test_post()[pri:0, instance:tests.CreateapettypeTest@146044d7]" started-at="2026-05-13T09:51:42 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.CreateapettypeTest -->
+      <class name="tests.DeleteaspecialtybyidTest">
+        <test-method signature="test_delete()[pri:0, instance:tests.DeleteaspecialtybyidTest@77be656f]" started-at="2026-05-13T09:51:42 IST" name="test_delete" finished-at="2026-05-13T09:51:42 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_delete -->
+      </class> <!-- tests.DeleteaspecialtybyidTest -->
+      <class name="tests.ListspetTest">
+        <test-method signature="test_get()[pri:0, instance:tests.ListspetTest@70b0b186]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:43 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.ListspetTest -->
+      <class name="tests.GetapetbyidTest">
+        <test-method signature="test_get()[pri:0, instance:tests.GetapetbyidTest@23a5fd2]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:42 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.GetapetbyidTest -->
+      <class name="tests.GetavetbyidTest">
+        <test-method signature="test_get()[pri:0, instance:tests.GetavetbyidTest@58fdd99]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:42 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.GetavetbyidTest -->
+      <class name="tests.ListsvetsTest">
+        <test-method signature="test_get()[pri:0, instance:tests.ListsvetsTest@5d20e46]" started-at="2026-05-13T09:51:43 IST" name="test_get" finished-at="2026-05-13T09:51:43 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.ListsvetsTest -->
+      <class name="tests.UpdateapetownersdetailsTest">
+        <test-method signature="test_put()[pri:0, instance:tests.UpdateapetownersdetailsTest@6a472554]" started-at="2026-05-13T09:51:43 IST" name="test_put" finished-at="2026-05-13T09:51:43 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_put -->
+      </class> <!-- tests.UpdateapetownersdetailsTest -->
+      <class name="tests.DeleteapettypebyidTest">
+        <test-method signature="test_delete()[pri:0, instance:tests.DeleteapettypebyidTest@797badd3]" started-at="2026-05-13T09:51:42 IST" name="test_delete" finished-at="2026-05-13T09:51:42 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_delete -->
+      </class> <!-- tests.DeleteapettypebyidTest -->
+      <class name="tests.GeneratedTest">
+        <test-method signature="test_patch()[pri:0, instance:tests.GeneratedTest@62bd765]" started-at="2026-05-13T09:51:42 IST" name="test_patch" finished-at="2026-05-13T09:51:42 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_patch -->
+      </class> <!-- tests.GeneratedTest -->
+      <class name="tests.AddsavetvisitTest">
+        <test-method signature="test_post()[pri:0, instance:tests.AddsavetvisitTest@59717824]" started-at="2026-05-13T09:51:42 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.AddsavetvisitTest -->
+      <class name="tests.GetavisitbyidTest">
+        <test-method signature="test_get()[pri:0, instance:tests.GetavisitbyidTest@6b1274d2]" started-at="2026-05-13T09:51:42 IST" name="test_get" finished-at="2026-05-13T09:51:42 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_get -->
+      </class> <!-- tests.GetavisitbyidTest -->
+      <class name="tests.AddsapettoanownerTest">
+        <test-method signature="test_post()[pri:0, instance:tests.AddsapettoanownerTest@28c4711c]" started-at="2026-05-13T09:51:42 IST" name="test_post" finished-at="2026-05-13T09:51:42 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_post -->
+      </class> <!-- tests.AddsapettoanownerTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

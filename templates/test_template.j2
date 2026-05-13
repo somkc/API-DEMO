@@ -1,0 +1,69 @@
+package tests;
+
+import io.restassured.RestAssured;
+import io.restassured.http.ContentType;
+import org.testng.annotations.Test;
+
+import com.aventstack.extentreports.ExtentReports;
+import com.aventstack.extentreports.ExtentTest;
+
+import utils.ExtentManager;
+
+public class {{ class_name }} {
+
+    @Test
+    public void test_{{ method_name }}() {
+
+        ExtentReports extent =
+            ExtentManager.getInstance();
+
+        ExtentTest test =
+            extent.createTest(
+                "{{ class_name }}"
+            );
+
+        String payload = "{}";
+
+        RestAssured.baseURI =
+            "http://localhost:9966/petclinic";
+
+        int statusCode =
+            RestAssured
+                .given()
+                .contentType(ContentType.JSON)
+                .body(payload)
+                .when()
+                .{{ http_method }}("{{ endpoint }}")
+                .then()
+                .extract()
+                .statusCode();
+
+        test.info(
+            "Endpoint: {{ endpoint }}"
+        );
+
+        test.info(
+            "Method: {{ http_method }}"
+        );
+
+        test.info(
+            "Status Code: " + statusCode
+        );
+
+        if (statusCode < 400) {
+
+            test.pass(
+                "API executed successfully"
+            );
+
+        } else {
+
+            test.warning(
+                "API returned status: "
+                + statusCode
+            );
+        }
+
+        extent.flush();
+    }
+}

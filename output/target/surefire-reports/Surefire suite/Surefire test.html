@@ -1,0 +1,250 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>34/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed May 13 09:51:41 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>1 seconds (1828 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.ListspetTest.test_get()'><b>test_get</b><br>Test class: tests.ListspetTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ListspetTest@70b0b186</td></tr>
+<tr>
+<td title='tests.GeneratedTest.test_patch()'><b>test_patch</b><br>Test class: tests.GeneratedTest</td>
+<td></td>
+<td>0</td>
+<td>tests.GeneratedTest@62bd765</td></tr>
+<tr>
+<td title='tests.ListspetownersTest.test_get()'><b>test_get</b><br>Test class: tests.ListspetownersTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ListspetownersTest@7bc1a03d</td></tr>
+<tr>
+<td title='tests.ListsspecialtiesTest.test_get()'><b>test_get</b><br>Test class: tests.ListsspecialtiesTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ListsspecialtiesTest@7364985f</td></tr>
+<tr>
+<td title='tests.AddsavetvisitTest.test_post()'><b>test_post</b><br>Test class: tests.AddsavetvisitTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AddsavetvisitTest@59717824</td></tr>
+<tr>
+<td title='tests.UpdateavisitbyidTest.test_put()'><b>test_put</b><br>Test class: tests.UpdateavisitbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.UpdateavisitbyidTest@61d47554</td></tr>
+<tr>
+<td title='tests.DeleteaspecialtybyidTest.test_delete()'><b>test_delete</b><br>Test class: tests.DeleteaspecialtybyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.DeleteaspecialtybyidTest@77be656f</td></tr>
+<tr>
+<td title='tests.DeleteavisitbyidTest.test_delete()'><b>test_delete</b><br>Test class: tests.DeleteavisitbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.DeleteavisitbyidTest@221af3c0</td></tr>
+<tr>
+<td title='tests.AddsapettoanownerTest.test_post()'><b>test_post</b><br>Test class: tests.AddsapettoanownerTest</td>
+<td></td>
+<td>0</td>
+<td>tests.AddsapettoanownerTest@28c4711c</td></tr>
+<tr>
+<td title='tests.CreateavetTest.test_post()'><b>test_post</b><br>Test class: tests.CreateavetTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CreateavetTest@473b46c3</td></tr>
+<tr>
+<td title='tests.GetaspecialtybyidTest.test_get()'><b>test_get</b><br>Test class: tests.GetaspecialtybyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.GetaspecialtybyidTest@551bdc27</td></tr>
+<tr>
+<td title='tests.DeleteanownerbyidTest.test_delete()'><b>test_delete</b><br>Test class: tests.DeleteanownerbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.DeleteanownerbyidTest@3c0a50da</td></tr>
+<tr>
+<td title='tests.GetavetbyidTest.test_get()'><b>test_get</b><br>Test class: tests.GetavetbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.GetavetbyidTest@58fdd99</td></tr>
+<tr>
+<td title='tests.GetapettypebyidTest.test_get()'><b>test_get</b><br>Test class: tests.GetapettypebyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.GetapettypebyidTest@dd3b207</td></tr>
+<tr>
+<td title='tests.GetavisitbyidTest.test_get()'><b>test_get</b><br>Test class: tests.GetavisitbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.GetavisitbyidTest@6b1274d2</td></tr>
+<tr>
+<td title='tests.UpdateapetownersdetailsTest.test_put()'><b>test_put</b><br>Test class: tests.UpdateapetownersdetailsTest</td>
+<td></td>
+<td>0</td>
+<td>tests.UpdateapetownersdetailsTest@6a472554</td></tr>
+<tr>
+<td title='tests.DeleteapettypebyidTest.test_delete()'><b>test_delete</b><br>Test class: tests.DeleteapettypebyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.DeleteapettypebyidTest@797badd3</td></tr>
+<tr>
+<td title='tests.DeleteavetbyidTest.test_delete()'><b>test_delete</b><br>Test class: tests.DeleteavetbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.DeleteavetbyidTest@19dc67c2</td></tr>
+<tr>
+<td title='tests.UpdateapettypebyidTest.test_put()'><b>test_put</b><br>Test class: tests.UpdateapettypebyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.UpdateapettypebyidTest@525b461a</td></tr>
+<tr>
+<td title='tests.CreateaspecialtyTest.test_post()'><b>test_post</b><br>Test class: tests.CreateaspecialtyTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CreateaspecialtyTest@1e9e725a</td></tr>
+<tr>
+<td title='tests.UpdateapetsdetailsTest.test_put()'><b>test_put</b><br>Test class: tests.UpdateapetsdetailsTest</td>
+<td></td>
+<td>0</td>
+<td>tests.UpdateapetsdetailsTest@7ff2a664</td></tr>
+<tr>
+<td title='tests.AddsapetownerTest.test_post()'><b>test_post</b><br>Test class: tests.AddsapetownerTest</td>
+<td></td>
+<td>1</td>
+<td>tests.AddsapetownerTest@1c72da34</td></tr>
+<tr>
+<td title='tests.CreateavisitTest.test_post()'><b>test_post</b><br>Test class: tests.CreateavisitTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CreateavisitTest@516be40f</td></tr>
+<tr>
+<td title='tests.ListspettypesTest.test_get()'><b>test_get</b><br>Test class: tests.ListspettypesTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ListspettypesTest@ba8d91c</td></tr>
+<tr>
+<td title='tests.CreateauserTest.test_post()'><b>test_post</b><br>Test class: tests.CreateauserTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CreateauserTest@15d9bc04</td></tr>
+<tr>
+<td title='tests.ListsvetsTest.test_get()'><b>test_get</b><br>Test class: tests.ListsvetsTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ListsvetsTest@5d20e46</td></tr>
+<tr>
+<td title='tests.UpdateapetbyidTest.test_put()'><b>test_put</b><br>Test class: tests.UpdateapetbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.UpdateapetbyidTest@3d36e4cd</td></tr>
+<tr>
+<td title='tests.GetapetownerbyidTest.test_get()'><b>test_get</b><br>Test class: tests.GetapetownerbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.GetapetownerbyidTest@78a2da20</td></tr>
+<tr>
+<td title='tests.UpdateaspecialtybyidTest.test_put()'><b>test_put</b><br>Test class: tests.UpdateaspecialtybyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.UpdateaspecialtybyidTest@58c1c010</td></tr>
+<tr>
+<td title='tests.ListsvisitsTest.test_get()'><b>test_get</b><br>Test class: tests.ListsvisitsTest</td>
+<td></td>
+<td>0</td>
+<td>tests.ListsvisitsTest@709ba3fb</td></tr>
+<tr>
+<td title='tests.CreateapettypeTest.test_post()'><b>test_post</b><br>Test class: tests.CreateapettypeTest</td>
+<td></td>
+<td>0</td>
+<td>tests.CreateapettypeTest@146044d7</td></tr>
+<tr>
+<td title='tests.GetapetbyidTest.test_get()'><b>test_get</b><br>Test class: tests.GetapetbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.GetapetbyidTest@23a5fd2</td></tr>
+<tr>
+<td title='tests.UpdateavetbyidTest.test_put()'><b>test_put</b><br>Test class: tests.UpdateavetbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.UpdateavetbyidTest@b7f23d9</td></tr>
+<tr>
+<td title='tests.DeleteapetbyidTest.test_delete()'><b>test_delete</b><br>Test class: tests.DeleteapetbyidTest</td>
+<td></td>
+<td>0</td>
+<td>tests.DeleteapetbyidTest@646be2c3</td></tr>
+</table><p>
+</body>
+</html>
